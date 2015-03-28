@@ -1,5 +1,5 @@
 Welcome to the pl-benchmarks wiki!
 
-- Benchmark results -
+### Benchmark results
 
-[Yehonal](yehonal)
+- [Yehonal](yehonal)
