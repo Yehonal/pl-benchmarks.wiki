@@ -2,6 +2,8 @@
 
 **RAM**: 6GB DDR3
 
+## COMPILED LANGUAGES
+
 ### c 
 
 real	0m7.609s
@@ -36,6 +38,9 @@ real	1m18.118s
 user	1m17.971s
 
 sys	0m0.149s
+
+
+## INTERPRETED LANGUAGES
 
 
 ### nodejs ( javascript )
